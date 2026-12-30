@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="715" viewBox="0 0 1100 715" role="img" aria-labelledby="title desc">
+  <title id="title">Why Fern disappears from Elm Print</title>
+  <desc id="desc">Elm Print is the first print shop. Fern is visible with a missing proof. Uploading the proof leaves the poster phase at Setup and the work state at Idle. Fern disappears until the designer confirms the order. The work state becomes Queued and the poster reappears.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #183733 }
+    .number {font-size: 18px; font-weight: 700; text-anchor: middle; fill: white}
+    .cap {font-size: 15px; letter-spacing: 2px; font-weight: 700}
+    .head {font-size: 42px; font-weight: 750; letter-spacing: -1px}
+    .sub {font-size: 22px; font-weight: 450}
+    .event {font-size: 24px; font-weight: 680}
+    .key {font-size: 17px; font-weight: 500}
+    .data {font-size: 24px; font-weight: 620}
+    .status {font-size: 22px; font-weight: 720; text-anchor: middle}
+    .note {font-size: 20px; font-weight: 450}
+    .green {fill: #12644f}
+    .rust {fill: #993d24}
+    .paper {fill: #fcfbf6}
+  </style>
+  <rect width="1100" height="715" rx="22" fill="#f4f1e8"/>
+  <rect x="32" y="28" width="120" height="126" rx="6" fill="#103e36"/>
+  <circle cx="117" cy="58" r="17" fill="#ffc484"/>
+  <g fill="#c5e8c9">
+    <path d="M65 142 Q61 86 98 47 Q73 89 69 142 Z"/>
+    <path d="M66 128 Q43 122 45 97 Q64 104 66 128 M69 108 Q48 94 58 72 Q74 84 69 108 M79 79 Q65 60 84 45 Q89 62 79 79"/>
+    <path d="M68 137 Q87 106 129 111 Q104 139 68 137 M70 110 Q84 82 116 86 Q101 106 70 110 M80 83 Q88 62 108 65 Q100 80 80 83"/>
+  </g>
+  <text x="182" y="53" class="cap green">PRINT SHOP   /   A WORKED EXAMPLE</text>
+  <text x="180" y="101" class="head" style="font-weight:700">The poster that vanished</text>
+  <text x="182" y="139" class="sub">The designer chose Elm Print as the first print shop for Fern.</text>
+  <path d="M67 243 V533" stroke="#b0bcb3" stroke-width="3"/>
+  <rect x="107" y="182" width="959" height="132" rx="15" class="paper" stroke="#d7dcd2"/>
+  <circle cx="67" cy="245" r="22" fill="#12644f"/>
+  <text x="67" y="251" class="number" style="fill:#ffffff;font-weight:700">1</text>
+  <text x="136" y="219" class="event" style="font-weight:700">Designer asks for help</text>
+  <text x="137" y="254" class="key">Has proof</text>
+  <text x="137" y="286" class="data">No</text>
+  <text x="315" y="254" class="key">Poster phase</text>
+  <text x="315" y="286" class="data">Setup</text>
+  <text x="523" y="254" class="key">Work state at Elm Print</text>
+  <text x="523" y="286" class="data">Idle</text>
+  <rect x="825" y="218" width="213" height="58" rx="29" fill="#d9efe2"/>
+  <text x="931" y="254" class="status green" style="fill:#12563f;font-weight:700">Visible</text>
+  <rect x="107" y="327" width="959" height="132" rx="15" fill="#ffebdf" stroke="#da937b"/>
+  <circle cx="67" cy="391" r="22" fill="#993d24"/>
+  <text x="67" y="397" class="number" style="fill:#ffffff;font-weight:700">2</text>
+  <text x="136" y="364" class="event rust" style="font-weight:700;fill:#993d24">Designer uploads proof</text>
+  <text x="137" y="399" class="key">Has proof</text>
+  <text x="137" y="431" class="data rust">Yes</text>
+  <text x="315" y="399" class="key">Poster phase</text>
+  <text x="315" y="431" class="data">Setup</text>
+  <text x="523" y="399" class="key">Work state at Elm Print</text>
+  <text x="523" y="431" class="data">Idle</text>
+  <rect x="825" y="363" width="213" height="58" rx="29" fill="#993d24"/>
+  <text x="931" y="399" class="status paper" style="fill:#ffffff;font-weight:700">Absent</text>
+  <rect x="107" y="472" width="959" height="132" rx="15" class="paper" stroke="#d7dcd2"/>
+  <circle cx="67" cy="536" r="22" fill="#12644f"/>
+  <text x="67" y="542" class="number" style="fill:#ffffff;font-weight:700">3</text>
+  <text x="136" y="509" class="event" style="font-weight:700">Designer confirms order</text>
+  <text x="137" y="544" class="key">Has proof</text>
+  <text x="137" y="576" class="data">Yes</text>
+  <text x="315" y="544" class="key">Poster phase</text>
+  <text x="315" y="576" class="data green">Production</text>
+  <text x="523" y="544" class="key">Work state at Elm Print</text>
+  <text x="523" y="576" class="data green">Queued</text>
+  <rect x="825" y="508" width="213" height="58" rx="29" fill="#d9efe2"/>
+  <text x="931" y="544" class="status green" style="fill:#12563f;font-weight:700">Visible</text>
+  <text x="107" y="650" class="cap rust" style="font-weight:700;fill:#993d24">WHAT CHANGED AT STEP 2?</text>
+  <text x="107" y="682" class="note">The proof was saved. Elm Print stopped seeing Fern before the designer authorized production.</text>
+</svg>

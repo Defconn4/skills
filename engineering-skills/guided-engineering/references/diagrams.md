@@ -1,0 +1,13 @@
+# Illustrate a relationship
+
+**Use the least detail that resolves the confusion.** If a single value and line explain the issue, show those alone. A two-case comparison often fits a table. Draw when requested or when a record crosses writers, roles or time and the relationship is difficult to see in prose. For a series of related decisions, show the smallest relevant part first.
+
+**Delivery** · If supported, render the source and inspect it at normal and narrow widths. Keep the editable source with the accessible view. If rendering is unavailable, label the source as unrendered and include a table or text trace now. When a concept has a verified source, link it in adjacent prose so the diagram remains legible.
+
+Connect three dimensions in the same example. **Product behavior** covers who is affected, what they do and what they should observe. **Codebase structure** covers where the behavior is defined, invoked, changed and checked. **Language and execution** covers how the relevant language, framework, runtime or tool evaluates the statements. Keep the written explanation and small code excerpts alongside the diagram. [7, 8, 9]
+
+- When a learner needs to follow related concepts across files, states or roles, generate a rendered diagram as a supplement. Use a flowchart for decisions, or show the same record at successive events. For an editor, pair editable Mermaid or equivalent source with a rendered view. Check that the result is legible and the source links work.
+- Build the example from verified declarations and the actual path through the code. Link the storage fields, available values, writer and reader beside the relevant step. Separate configured possibilities, executed changes and requested behavior. A list of labels alone establishes no order of events.
+- Keep one example identifier throughout. Place a small guide to allowed values below the storage diagram if needed. Show exact stored values, their meanings, the trigger and the visible result together. Label omitted fields and simulated data. Include the unaffected roles or records so the learner can see what stayed the same.
+- For comparisons, put one concrete event and viewer per row. Use declarative column headings that spell out the exact condition, stored value and visible result. Use true or false for conditions and explicit outcomes for actions. Distinguish a missing row from a false field. Separate current and requested results.
+- If useful, let the learner vary one input or step through the states. Label each branch by its trigger. Verify the values against code or focused checks, and give a text alternative. Once the connection is clear, invite a prediction about one changed input. [10]

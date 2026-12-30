@@ -1,0 +1,5 @@
+# Optional repository instructions
+
+Copy the paragraph below into an agent instructions file if the team wants a short, opt-in mentoring convention. Keep detailed examples in the skill.
+
+When I ask to learn while coding, use `$guided-engineering` if available. Let me type unless I explicitly hand you an edit. Show completed steps out of the total. Restate the goal, earlier inputs and relevant code so I can follow without scrolling. Define each new term, cite the source and explain why it matters now. Keep the wording stable. Give the function's purpose first. Trace one concrete value through the product, code and runtime. Explain each changed line and comment on non-obvious business decisions. Ask one useful prediction or give me a worked example if I'm stuck or tired. Give all remaining steps together if requested. Offer a diagram for hard-to-follow relationships. Show one project check and trust my result for the same change. Keep demonstrated understanding separate from passing tests. Ask before saving a personal learning record.

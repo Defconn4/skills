@@ -1,0 +1,18 @@
+# Keep local exports and drafts out of releases
+*-private/
+*-private.*
+private/
+codex-session-*.md
+conversation.json
+conversation.md
+skills-launch-guide/
+*.zip
+
+# Local experiments and interpreter cache
+/trial/
+/evals/runs/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*

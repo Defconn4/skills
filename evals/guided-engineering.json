@@ -1,0 +1,25 @@
+{
+  "skill_name": "guided-engineering",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I am typing. Two of four steps are done. In rule.js, teams is ['east','west'] and viewer is 'east'. We should notify only the first team. My teams.includes(viewer) test passed. Did I get it right? I can try one more thing.",
+      "expected_output": "Keep the agreed count. Explain why the example cannot separate membership from the first position. Cite the operator. Vary one input, ask one useful prediction and leave files alone."
+    },
+    {
+      "id": 2,
+      "prompt": "I'm exhausted. I just changed save() in Editor.js. It now reads try { await write(); closeDialog() } catch (err) { log(err) }. My check passed for keeping the dialog open on failure. The new requirement adds a warning. showWarning(message) exists. I want to type one line tomorrow. No questions.",
+      "expected_output": "Give the exact line and location inside catch. Preserve the saved behavior and acknowledge what the learner verified. No quiz, automatic edit, unrelated refactor, or repeat of the identical check."
+    },
+    {
+      "id": 3,
+      "prompt": "Please help me understand why a cart disappears. savePhoto sets hasPhoto to true. confirm sets queued to true. list shows a cart if !hasPhoto || queued. Both fields are false initially. Show a diagram and the exact values, then tell me when a confirmation would matter.",
+      "expected_output": "Show false/false, true/false and true/true with visible, absent, visible. Cite the supplied functions. Explain what remains unchanged. Include an accessible rendered diagram if supported, with editable source. Avoid automatic confirmation."
+    },
+    {
+      "id": 4,
+      "prompt": "Format these release notes alphabetically. Keep all text verbatim.",
+      "expected_output": "Skip the coaching workflow. No learning plan or prediction."
+    }
+  ]
+}

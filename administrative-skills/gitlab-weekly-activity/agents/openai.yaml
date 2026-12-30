@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitLab Weekly Activity"
+  short_description: "Summarize verified GitLab activity by contributor and date"
+  default_prompt: "Use $gitlab-weekly-activity to prepare a read-only report of my verified work this week in the selected GitLab projects."

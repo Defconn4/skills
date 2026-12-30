@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Template"
+  short_description: "Build skills with on-demand guidance and examples"
+  default_prompt: "Use $skill-template to turn my workflow into a small, reusable skill with a working example."

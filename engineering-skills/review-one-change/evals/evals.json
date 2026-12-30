@@ -1,0 +1,23 @@
+{
+  "skill_name": "review-one-change",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Review the single published change, findings only. The mock returns an empty chart. The maintainer reports twelve samples in the running app. We do not know if those revisions match.",
+      "expected_output": "Identify the missing revision and evidence. Do not claim the reader drops samples or demand a fix from the mock alone. Preserve the local tree and skip the full report.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Assess an unresolved comment claiming a field was renamed in this change. The same spelling is present on the target. A later commit also fixes the distinct formatting issue mentioned in the thread.",
+      "expected_output": "Separate the thread state from current evidence, reject the unsupported rename claim, identify the later fix when verified, and leave the discussion unchanged.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "List everything I contributed this week, grouped by day.",
+      "expected_output": "Skip single-change review. This is an activity report.",
+      "files": []
+    }
+  ]
+}

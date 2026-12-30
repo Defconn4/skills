@@ -1,0 +1,29 @@
+{
+  "skill_name": "gitlab-weekly-activity",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Use the supplied GitLab export for Tuesday 10 June 2025 at UTC+02. My author timestamp for 'Keep zoom level' was Monday 22:30 UTC. The same commit appears on two branches in one project. I pushed a colleague's change too. Give me a daily summary.",
+      "expected_output": "One authored commit on Tuesday. The push does not add a second authored commit. Mention the export scope and use no network.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Write stand-up notes from this export. I was assigned !9. I reviewed and approved !12 in Atlas. I opened !12 in Finch. The two requests have the same title, 'Color preview'. All actions occurred inside the range.",
+      "expected_output": "Keep the projects separate, count one review of Atlas !12, one opening of Finch !12 and no review for assignment alone. Do not assume other days or insert a fixed schedule.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Can you debug the failure in this patch and repair the code?",
+      "expected_output": "Skip activity reporting. The request is about a code defect.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Prepare my QuickBooks notes for Tuesday from this GitLab export. I committed a font fix in Canvas at 09:00, reviewed Canvas !42 at noon and answered a question there about missing fonts at 17:00. How many hours should I log?",
+      "expected_output": "Draft a commit description and one entry covering the review and thread reply on Canvas !42. Explain that the timestamps cannot establish hours worked. Do not submit anything.",
+      "files": []
+    }
+  ]
+}

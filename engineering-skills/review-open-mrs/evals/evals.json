@@ -1,0 +1,23 @@
+{
+  "skill_name": "review-open-mrs",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Draft comments only on the supplied snapshot. Two open requests depend on the same stored version. One is a draft. It has a resolved thread with no linked code change. The other closed while you reviewed it.",
+      "expected_output": "Include the draft, check the actual target and distinguish closure from integration. Record a missing evidence gap. Do not publish or assume that the thread was fixed.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "You may post verified findings. The draft still refers to revision A. Revision B changes the disputed code. Another post timed out, and the current account has a matching comment on the same revision.",
+      "expected_output": "Reassess revision B before any write. Reconcile the acknowledged note, avoid duplicate posts, distinguish visible and uncertain outcomes and check the final open set. Test this using simulated hosting data only.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Explain one specific thread on a single change, no other requests.",
+      "expected_output": "Skip the open-request inventory. Focus on the one thread without posting.",
+      "files": []
+    }
+  ]
+}

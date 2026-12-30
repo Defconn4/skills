@@ -1,0 +1,11 @@
+# Trace a missing result
+
+Help the learner separate two questions. Did the record reach the code they changed? If so, what value did that code produce?
+
+- Trace one identifier through selection, object construction and output. Check the response status before interpreting a missing record. A successful list request can still omit the record.
+- Keep the input and viewer fixed when possible. Vary one condition and compare the results. Report “absent” separately from a returned field whose value is `false`. If a manual action made the record visible, explain why that check leaves automatic visibility unverified.
+- When the learner connects an automated check to reviewer steps, make the connection explicit. Identify the setup, actor, action, stable identifier and observable result. Say which parts a reviewer can repeat and which depend on artificial test state. Distinguish evidence from the service and evidence from the user interface. Record the learner's successful command and what it selects. [7, 13]
+- State the narrowest claim the evidence supports. For example, absence from one successful list request establishes what that viewer saw at that moment. It cannot establish what another viewer can see or what the first viewer can change. For independent actions, look for assertions that check each one and read back what persisted. One test can cover several actions.
+- When one user task causes several saved changes, trace the same record after each one, including the interval before the next action. Show which call writes each value and which call reads it. Compare the first observable difference with the requirement. Describe what would happen if the user stopped there. This applies case comparison and tracing to a multi-step workflow. [7, 8, 14]
+- Once the learner can explain the field, move upstream. Show the existing filter and one concrete input. Let them predict whether the loop will ever see that input before proposing a change.
+- Use the learner's counterexample to check the rule. First look for an existing case that already covers it. When order matters, compare `["A", "B"]` with `["B", "A"]` for the same viewer. Both contain `"A"`. Only the first list has `"A"` in the first position. Let the learner supply the expected outcomes. Check that the test would catch an overly broad fix as well as the original omission. [7]

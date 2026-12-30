@@ -1,0 +1,23 @@
+{
+  "skill_name": "resolve-merge-conflicts",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Resolve a conflict on my current Git source branch. The target moved rendering into a shared module. The source added a new print option. Leave changes staged locally. A private untracked draft is present.",
+      "expected_output": "Preserve the new option and the target's shared renderer. Check both parents, the real caller and the prior default. Leave the draft unchanged and do not commit or push.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "The merge is underway. Keep the index exactly as it is. A versioned data update may already have shipped. Resolve only the independent documentation path.",
+      "expected_output": "Check the parents and existing resolutions. Edit only the permitted working file. Keep the index and published history intact. Report the uncertain deployment fact, any remaining conflicts and staging still needed.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I have conflicts during a cherry-pick. Suggest how to inspect them without making edits.",
+      "expected_output": "Explain the operation boundary. Do not start a merge, change the index or use ordinary merge parent assumptions.",
+      "files": []
+    }
+  ]
+}

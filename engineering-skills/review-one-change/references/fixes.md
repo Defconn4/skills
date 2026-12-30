@@ -1,0 +1,7 @@
+# Apply confirmed fixes locally
+
+1. Recheck the current revision, target and saved changes. Keep existing work intact. Respect the selected priorities, paths and operation permissions. Skip findings that still depend on unverified claims.
+2. Reproduce each failure where practical. Address the highest-impact confirmed defect first. Prefer a small correction using the codebase's existing mechanisms. Preserve names and public behavior outside the requested change. Restore only an incidental rename introduced by the patch and the references that go with it.
+3. Inspect nearby coverage. Add or change a test when it protects a distinct failure the existing checks miss. Run the narrowest meaningful checks using the project's tools. Verify through the normal entry point when claiming the end-to-end result. Distinguish inherited failures from those caused by the edit.
+4. Inspect staged and unstaged diffs separately. Leave the new edits unstaged. For each proposed change, list the files, including deletions and both sides of renames. Identify shared hunks if the proposed commits overlap.
+5. Draft one commit message per independent correction in the project's style when requested or delivering a full local fix. Report the trigger, rationale, verification and remaining gaps alongside the draft. Keep the recommendation for the published revision separate until the new code is actually published.

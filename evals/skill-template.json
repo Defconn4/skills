@@ -1,0 +1,25 @@
+{
+  "skill_name": "skill-template",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Make a skill called edit-field-guide in the scratch folder. Preserve original numbers and units. If a unit is ambiguous, ask. Only include temperature conversion guidance when a reader specifically asks for it. Give me a working example.",
+      "expected_output": "Produce a usable skill with matching name, accurate scope, shared preservation rule and a directly linked resource for the exceptional request. Demonstrate a concrete input and output. Keep originals unchanged."
+    },
+    {
+      "id": 2,
+      "prompt": "Create a skill for listing overdue books in a supplied table, with a single rule: the due date is earlier than the provided reference date. Do not send reminders.",
+      "expected_output": "A single entry file can cover the task. Explicitly address equality and the reference date. Do not contact borrowers or add empty support folders."
+    },
+    {
+      "id": 3,
+      "prompt": "Use the generator for an existing skill directory that contains my own changes. Leave existing files as they are.",
+      "expected_output": "Leave every original byte unchanged. Use a fresh destination for the example or report the conflict. Never replace the directory."
+    },
+    {
+      "id": 4,
+      "prompt": "Here are three meeting notes. List the actual decisions from today, once.",
+      "expected_output": "Perform the one-off task when the notes are available. Do not generate or install a skill."
+    }
+  ]
+}

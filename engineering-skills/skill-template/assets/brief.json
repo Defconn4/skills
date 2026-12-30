@@ -1,0 +1,20 @@
+{
+  "name": "index-meeting-decisions",
+  "description": "Extract agreed decisions from supplied meeting notes when a decision index is requested. Skip general summaries, task assignment and sending messages.",
+  "title": "Index agreed decisions",
+  "purpose": "Give readers a short record of what was settled and the source line for each decision.",
+  "steps": [
+    "Work only from the supplied notes. Preserve the original text and line order.",
+    "Find explicit agreements or approvals. Keep proposals and assigned tasks out of the decision list.",
+    "For each decision, give its short wording and a line number or section name. Identify the decision maker only when stated."
+  ],
+  "references": [
+    {
+      "slug": "conflicts",
+      "when": "Two passages disagree about the same decision",
+      "title": "Resolve conflicting decisions",
+      "body": "Compare both passages. When an explicit correction replaces the first decision, report the correction and cite both. Otherwise put the competing options and references under Unresolved. Never select a winner on timing alone."
+    }
+  ],
+  "finish": "Return a Markdown table of decisions and sources. If none are confirmed, say so. Report unresolved choices separately. Stop after preparing the index."
+}

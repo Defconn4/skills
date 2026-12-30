@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resolve Merge Conflicts"
+  short_description: "Preserve intent on both sides of a Git merge"
+  default_prompt: "Use $resolve-merge-conflicts to reconcile this source branch with its verified target and leave the result staged locally."

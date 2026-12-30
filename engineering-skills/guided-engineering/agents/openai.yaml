@@ -1,0 +1,4 @@
+interface:
+  display_name: "Guided Engineering"
+  short_description: "Learn while shipping a real code change"
+  default_prompt: "Use $guided-engineering to help me make this change in my editor, one useful step at a time."

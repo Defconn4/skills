@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Open Requests"
+  short_description: "Review open changes and draft evidence-based comments"
+  default_prompt: "Use $review-open-mrs to review the open requests in this repository and keep all feedback in a private report."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review One Change"
+  short_description: "Check a change against its requirements and feedback"
+  default_prompt: "Use $review-one-change to check this change against its requirements and discussions. Return findings only."
